@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?ccsproject version="1.0"?>
+<projectOptions>
+	<ccsVariant value="50:Theia-based"/>
+	<ccsVersion value="70.2.0"/>
+	<deviceFamily value="MSP430"/>
+	<executableActions value=""/>
+	<createSlaveProjects value=""/>
+	<templateProperties value="id=BlinkLED_MSP430FR5994.projectspec.BlinkLED_MSP430FR5994"/>
+	<connection value="common/targetdb/connections/TIMSP430-USB.xml"/>
+	<activeTargetConfiguration value="targetConfigs/MSP430FR5994.ccxml"/>
+	<origin value="C:\Users\johna\OneDrive - University of Texas at San Antonio\Embedded systems device\BlinkLED_MSP430FR5994\CCS\BlinkLED_MSP430FR5994.projectspec"/>
+	<filesToOpen value="main.c"/>
+</projectOptions>
